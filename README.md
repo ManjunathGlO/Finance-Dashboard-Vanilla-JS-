@@ -6,6 +6,21 @@ This project is a simple finance dashboard that helps users track their financia
   A clean and interactive finance dashboard built using <b>HTML, CSS, and JavaScript</b>.
 </p>
 
+
+<h4 align="center">Deployed On:</h4>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="vercel" />
+  <img src="https://img.shields.io/badge/Render-430098?style=for-the-badge&logo=render&logoColor=white" alt="render" />
+    <img src="https://img.shields.io/badge/Vercel-4285F4?style=for-the-badge&logo=vercel&logoColor=white" alt="vercel" />
+
+
+</p>
+
+
+
+<h3 align="center"><a href="https://finance-dashboard-vanilla-js-3tko.vercel.app"><strong>Want to see live preview »</strong></a></h3>
+<h1 align="center">📇 Finance Dashboard Vanilla JS </h1>
 <hr>
 
 <h2>🚀 Project Overview</h2>
