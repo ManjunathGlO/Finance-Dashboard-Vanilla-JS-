@@ -1,0 +1,62 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+  background: #0f172a;  /* DARK */
+  color: white;
+}
+
+.cards {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.cards div {
+  background: rgba(255,255,255,0.1); /* glass dark */
+  padding: 15px;
+  flex: 1;
+  border-radius: 8px;
+  color: white;
+}
+
+
+
+table {
+  width: 100%;
+  background: rgba(255,255,255,0.05);
+  margin-top: 20px;
+  color: white;
+}
+
+
+/* LIGHT MODE */
+body.light {
+  background: #ffffff;
+  color: #000;
+}
+
+body.light .cards div {
+  background: #ffffff;
+  color: #000;
+}
+
+body.light table {
+  background: #ffffff;
+  color: #000;
+}
+
+body.light th, 
+body.light td {
+  border-bottom: 1px solid #ddd;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+input {
+  padding: 8px;
+  margin-top: 10px;
+}
+
