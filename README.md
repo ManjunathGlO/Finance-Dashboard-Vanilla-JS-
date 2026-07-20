@@ -133,8 +133,9 @@ finance-dashboard/
 
 <hr>
 
-<h2>👨‍💻 Author</h2>
-<p>
-<b>ManjunathGL</b><br>
-Aspiring Full Stack Developer 🚀
-</p>
+## 👤 Author
+
+**Manjunath G L**  
+> - 💼 Aspiring Software Engineer
+> - 📍 Bengaluru, India 
+> - 📧 Email: manjunathgl064@gmail.com 
